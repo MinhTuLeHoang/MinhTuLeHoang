@@ -82,7 +82,7 @@ const minhtu = {
 | [**hospital-patient-caller**](https://github.com/MinhTuLeHoang/hospital-patient-caller) | `Kotlin` | Android app for calling patients' names in hospitals |
 | [**money-management-android**](https://github.com/MinhTuLeHoang/money-management-android) | `Kotlin` | Clean personal finance & expense tracker on Android |
 | [**face-detection**](https://github.com/MinhTuLeHoang/face-detection) | `TypeScript` | Real-time browser-based face detection experiment |
-| [**Autonomous-Car**](https://github.com/CEK19/Autonomous-Car) | `Python` `CV` | Driving-assisted system for autonomous vehicles (HCMUT CEK19) |
+| [**Autonomous-Car**](https://github.com/CEK19/Autonomous-Car) | `Python` `CV` | Driving-assisted system for autonomous vehicles (HCMUT · CE · K19) |
 
 <details>
 <summary><b>⚡ Click to run <code>$ cat fun-facts.sh</code></b></summary>
