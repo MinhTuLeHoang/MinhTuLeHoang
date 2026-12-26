@@ -1,0 +1,40 @@
+name: Update Profile Stats SVG
+
+on:
+  schedule:
+    # Runs daily at 02:00 UTC (09:00 ICT)
+    - cron: '0 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Regenerate assets/stats.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GH_STATS_TOKEN || secrets.GITHUB_TOKEN }}
+          GITHUB_LOGIN: MinhTuLeHoang
+        run: node .github/scripts/update-stats.mjs
+
+      - name: Commit & push if changed
+        run: |
+          if git diff --quiet assets/stats.svg; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats.svg
+          git commit -m "chore: auto-update profile stats SVG"
+          git push
