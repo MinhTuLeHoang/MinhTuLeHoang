@@ -1,14 +1,14 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Minh Tú Lê Hoàng — Frontend Developer Banner" width="100%" />
+  <a href="https://minhtulehoang.github.io/" target="_blank" rel="noopener noreferrer"><img src="./assets/banner.svg" alt="Minh Tú Lê Hoàng — Frontend Developer Banner" width="100%" /></a>
 </p>
 
 <br />
 
 <p align="center">
-  <a href="https://minhtulehoang.github.io/"><img src="https://img.shields.io/badge/✨_Portfolio-minhtulehoang.github.io-14E2C1?style=for-the-badge&logoColor=0B1117" alt="Portfolio Website" /></a>&nbsp;
-  <a href="https://minhtulehoang.github.io/blogs/"><img src="https://img.shields.io/badge/📝_Tech_Blog-Read_Notes-38BDF8?style=for-the-badge&logoColor=white" alt="Tech Blog" /></a>&nbsp;
-  <a href="https://www.linkedin.com/in/minh-t%c3%ba-l%c3%aa-ho%c3%a0ng-b679761b6/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;
-  <a href="mailto:tulhm@vng.com.vn"><img src="https://img.shields.io/badge/Email-Say_Hello-FF7A59?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://minhtulehoang.github.io/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/✨_Portfolio-minhtulehoang.github.io-14E2C1?style=for-the-badge&logoColor=0B1117" alt="Portfolio Website" /></a>&nbsp;
+  <a href="https://minhtulehoang.github.io/blogs/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/📝_Tech_Blog-Read_Notes-38BDF8?style=for-the-badge&logoColor=white" alt="Tech Blog" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/minh-t%c3%ba-l%c3%aa-ho%c3%a0ng-b679761b6/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;
+  <a href="mailto:tulhm@vng.com.vn" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Email-Say_Hello-FF7A59?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 <p align="center">
