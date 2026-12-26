@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://minhtulehoang.github.io/" target="_blank" rel="noopener noreferrer"><img src="./assets/banner.svg" alt="Minh Tú Lê Hoàng — Frontend Developer Banner" width="100%" /></a>
+  <a href="https://minhtulehoang.github.io/" target="_blank" rel="noopener noreferrer"><img src="./assets/banner.svg" alt="Minh Tú Lê Hoàng — Senior Frontend Developer Banner" width="100%" /></a>
 </p>
 
 <br />
@@ -24,7 +24,7 @@
 ```ts
 const minhtu = {
   location: "Ho Chi Minh City, Việt Nam 🇻🇳",
-  role: "Frontend Developer @ ZaloPay (VNG Corporation)",
+  role: "Senior Frontend Developer @ ZaloPay (VNG Corporation)",
   experience: "4+ years (since May 2022)",
   education: ["BK HCMUT — CSE-K19", "Trần Đại Nghĩa HS — 12CT (16-19)"],
   obsessions: ["Cold-start performance", "60fps motion", "Clean TypeScript", "Design systems"],

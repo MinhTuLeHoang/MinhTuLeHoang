@@ -87,8 +87,8 @@
     <text x="760" y="155" text-anchor="middle" dominant-baseline="central" fill="#14E2C1" font-size="22" font-weight="700" class="mono">&lt;/&gt;</text>
 
     <!-- Accent Eyebrow (top=82, bottom=106) -->
-    <rect x="42" y="82" width="218" height="24" rx="12" fill="#14E2C1" fill-opacity="0.12" stroke="#14E2C1" stroke-opacity="0.35"/>
-    <text x="151" y="94" text-anchor="middle" dominant-baseline="central" fill="#14E2C1" font-size="11.5" font-weight="600" letter-spacing="0.4" class="mono">FRONTEND DEV · 4+ YRS EXP</text>
+    <rect x="42" y="82" width="260" height="24" rx="12" fill="#14E2C1" fill-opacity="0.12" stroke="#14E2C1" stroke-opacity="0.35"/>
+    <text x="172" y="94" text-anchor="middle" dominant-baseline="central" fill="#14E2C1" font-size="11.5" font-weight="600" letter-spacing="0.4" class="mono">SENIOR FE DEV · 4+ YRS EXP</text>
 
     <!-- Main Heading -->
     <text x="42" y="154" fill="url(#titleGrad)" font-size="42" font-weight="800" letter-spacing="-1.2" class="sans">
