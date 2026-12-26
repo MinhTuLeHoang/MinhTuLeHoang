@@ -28,7 +28,7 @@ const minhtu = {
   experience: "4+ years (since May 2022)",
   education: ["BK HCMUT — CSE-K19", "Trần Đại Nghĩa HS — 12CT · Specialized Math (16-19)"],
   obsessions: ["Cold-start performance", "60fps motion", "Clean TypeScript", "Design systems"],
-  sideQuests: ["Go CLIs + Homebrew / WinGet", "Kotlin Android apps", "Browser extensions"],
+  sideQuests: ["Vibe-coding games 🎮", "Go CLIs + Homebrew / WinGet", "Kotlin Android apps", "Browser extensions"],
   motto: "Knowledge Shared = Knowledge²",
 };
 ```
@@ -48,11 +48,11 @@ const minhtu = {
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
 ![WebAssembly](https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![D3.js](https://img.shields.io/badge/D3.js-F9A03C?style=flat-square&logo=d3dotjs&logoColor=white)
+![D3.js](https://img.shields.io/badge/D3.js-F9A03C?style=flat-square&logo=d3&logoColor=white)
 
 **Beyond the Browser & Tooling**
 
@@ -65,7 +65,11 @@ const minhtu = {
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Homebrew](https://img.shields.io/badge/Homebrew-FBB040?style=flat-square&logo=homebrew&logoColor=0B1117)
-![WinGet](https://img.shields.io/badge/WinGet-0078D4?style=flat-square&logo=windowsterminal&logoColor=white)
+![WinGet](https://img.shields.io/badge/WinGet-0078D4?style=flat-square&logoColor=white)
+
+**Creative & Game Dev**
+
+![Vibe-Coding Games](https://img.shields.io/badge/🎮_Game_Dev-Vibe_Coding-14E2C1?style=flat-square&logoColor=0B1117)
 
 </div>
 
