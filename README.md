@@ -28,7 +28,7 @@ const minhtu = {
   experience: "4+ years (since May 2022)",
   education: ["BK HCMUT — CSE-K19", "Trần Đại Nghĩa HS — 12CT (16-19)"],
   obsessions: ["Cold-start performance", "60fps motion", "Clean TypeScript", "Design systems"],
-  sideQuests: ["Go CLIs + Homebrew tap", "Kotlin Android apps", "Browser extensions"],
+  sideQuests: ["Go CLIs + Homebrew / WinGet", "Kotlin Android apps", "Browser extensions"],
   motto: "Knowledge Shared = Knowledge²",
 };
 ```
@@ -50,6 +50,7 @@ const minhtu = {
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
+![WebAssembly](https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![D3.js](https://img.shields.io/badge/D3.js-F9A03C?style=flat-square&logo=d3dotjs&logoColor=white)
 
@@ -57,11 +58,14 @@ const minhtu = {
 
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Homebrew](https://img.shields.io/badge/Homebrew-FBB040?style=flat-square&logo=homebrew&logoColor=0B1117)
+![WinGet](https://img.shields.io/badge/WinGet-0078D4?style=flat-square&logo=windowsterminal&logoColor=white)
 
 </div>
 
@@ -74,7 +78,7 @@ const minhtu = {
 | [**minhtulehoang.github.io**](https://minhtulehoang.github.io/) | `HTML` `CSS` `ES` | Creative, fast-cold-start personal portfolio & tech blog |
 | [**minhthetus-ui**](https://github.com/MinhTuLeHoang/minhthetus-ui) | `TypeScript` | Curated UI component collection & micro-interaction lab |
 | [**super-god-extension**](https://github.com/MinhTuLeHoang/super-god-extension) | `TypeScript` | Browser extension to capture & store what matters |
-| [**minhthetus-cli**](https://github.com/MinhTuLeHoang/minhthetus-cli) | `Go` `Homebrew` | Personal CLI utility distributed via Homebrew tap |
+| [**minhthetus-cli**](https://github.com/MinhTuLeHoang/minhthetus-cli) | `Go` `Homebrew` `WinGet` | Personal CLI utility distributed via Homebrew tap & WinGet |
 | [**hospital-patient-caller**](https://github.com/MinhTuLeHoang/hospital-patient-caller) | `Kotlin` | Android app for calling patients' names in hospitals |
 | [**money-management-android**](https://github.com/MinhTuLeHoang/money-management-android) | `Kotlin` | Clean personal finance & expense tracker on Android |
 | [**face-detection**](https://github.com/MinhTuLeHoang/face-detection) | `TypeScript` | Real-time browser-based face detection experiment |
