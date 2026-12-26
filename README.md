@@ -1,14 +1,14 @@
 <p align="center">
-  <a href="https://minhtulehoang.github.io/" target="_blank" rel="noopener noreferrer"><img src="./assets/banner.svg" alt="Minh Tú Lê Hoàng — Senior Frontend Developer Banner" width="100%" /></a>
+  <a href="https://minhtulehoang.github.io/" target="_blank" rel="noopener noreferrer"><img src="./assets/banner.svg" alt="Minh Tú Lê Hoàng — Senior Frontend Developer Banner" width="900" height="260" /></a>
 </p>
 
 <br />
 
 <p align="center">
-  <a href="https://minhtulehoang.github.io/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/✨_Portfolio-minhtulehoang.github.io-14E2C1?style=for-the-badge&logoColor=0B1117" alt="Portfolio Website" /></a>&nbsp;
-  <a href="https://minhtulehoang.github.io/blogs/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/📝_Tech_Blog-Read_Notes-38BDF8?style=for-the-badge&logoColor=white" alt="Tech Blog" /></a>&nbsp;
-  <a href="https://www.linkedin.com/in/minh-t%c3%ba-l%c3%aa-ho%c3%a0ng-b679761b6/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;
-  <a href="mailto:minhtulehoang1302@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Email-Say_Hello-FF7A59?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://minhtulehoang.github.io/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/✨_Portfolio-minhtulehoang.github.io-14E2C1?style=for-the-badge&logoColor=0B1117" alt="Portfolio Website" height="28" /></a>&nbsp;
+  <a href="https://minhtulehoang.github.io/blogs/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/📝_Tech_Blog-Read_Notes-38BDF8?style=for-the-badge&logoColor=white" alt="Tech Blog" height="28" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/minh-t%c3%ba-l%c3%aa-ho%c3%a0ng-b679761b6/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="28" /></a>&nbsp;
+  <a href="mailto:minhtulehoang1302@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Email-Say_Hello-FF7A59?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" height="28" /></a>
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
 
 <br />
 
-<img src="./assets/divider.svg" alt="" width="100%" />
+<img src="./assets/divider.svg" alt="" width="900" height="6" />
 
 ## `whoami`
 
@@ -33,9 +33,9 @@ const minhtu = {
 };
 ```
 
-<img src="./assets/stats.svg" alt="GitHub Highlights: 4+ years experience, 897 contributions, 41 repositories, 31 stars" width="100%" />
+<img src="./assets/stats.svg" alt="GitHub Highlights: 4+ years experience, 897 contributions, 41 repositories, 31 stars" width="900" height="148" />
 
-<img src="./assets/divider.svg" alt="" width="100%" />
+<img src="./assets/divider.svg" alt="" width="900" height="6" />
 
 ## Tech Stack & Playground
 
@@ -73,7 +73,7 @@ const minhtu = {
 
 </div>
 
-<img src="./assets/divider.svg" alt="" width="100%" />
+<img src="./assets/divider.svg" alt="" width="900" height="6" />
 
 ## Featured Builds
 
@@ -105,7 +105,7 @@ $ cat fun-facts.sh
 
 <div align="center">
 
-<img src="./assets/divider.svg" alt="" width="100%" />
+<img src="./assets/divider.svg" alt="" width="900" height="6" />
 
 <sub>Crafted with curiosity &amp; lots of CSS · <b><a href="https://minhtulehoang.github.io/">Explore the live portfolio →</a></b></sub>
 
