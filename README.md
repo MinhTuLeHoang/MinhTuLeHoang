@@ -26,7 +26,7 @@ const minhtu = {
   location: "Ho Chi Minh City, Việt Nam 🇻🇳",
   role: "Senior Frontend Developer @ ZaloPay (VNG Corporation)",
   experience: "4+ years (since May 2022)",
-  education: ["BK HCMUT — CSE-K19", "Trần Đại Nghĩa HS — 12CT (16-19)"],
+  education: ["BK HCMUT — CSE-K19", "Trần Đại Nghĩa HS — 12CT · Specialized Math (16-19)"],
   obsessions: ["Cold-start performance", "60fps motion", "Clean TypeScript", "Design systems"],
   sideQuests: ["Go CLIs + Homebrew / WinGet", "Kotlin Android apps", "Browser extensions"],
   motto: "Knowledge Shared = Knowledge²",
