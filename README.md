@@ -1,28 +1,21 @@
-<div align="center">
-
-<img src="./assets/banner.svg" alt="Minh Tú Lê Hoàng — Frontend Developer Banner" width="100%" />
-
-<br />
-
-<a href="https://minhtulehoang.github.io/">
-  <img src="https://img.shields.io/badge/✨_Portfolio-minhtulehoang.github.io-14E2C1?style=for-the-badge&logoColor=0B1117" alt="Portfolio Website" />
-</a>
-<a href="https://minhtulehoang.github.io/blogs/">
-  <img src="https://img.shields.io/badge/📝_Tech_Blog-Read_Notes-38BDF8?style=for-the-badge&logoColor=white" alt="Tech Blog" />
-</a>
-<a href="https://www.linkedin.com/in/minh-t%c3%ba-l%c3%aa-ho%c3%a0ng-b679761b6/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="mailto:tulhm@vng.com.vn">
-  <img src="https://img.shields.io/badge/Email-Say_Hello-FF7A59?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
+<p align="center">
+  <img src="./assets/banner.svg" alt="Minh Tú Lê Hoàng — Frontend Developer Banner" width="100%" />
+</p>
 
 <br />
+
+<p align="center">
+  <a href="https://minhtulehoang.github.io/"><img src="https://img.shields.io/badge/✨_Portfolio-minhtulehoang.github.io-14E2C1?style=for-the-badge&logoColor=0B1117" alt="Portfolio Website" /></a>&nbsp;
+  <a href="https://minhtulehoang.github.io/blogs/"><img src="https://img.shields.io/badge/📝_Tech_Blog-Read_Notes-38BDF8?style=for-the-badge&logoColor=white" alt="Tech Blog" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/minh-t%c3%ba-l%c3%aa-ho%c3%a0ng-b679761b6/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;
+  <a href="mailto:tulhm@vng.com.vn"><img src="https://img.shields.io/badge/Email-Say_Hello-FF7A59?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+<p align="center">
+  <em>Turning complex fintech flows into silky-smooth, fast-cold-start web experiences.</em> 🚀
+</p>
+
 <br />
-
-*Turning complex fintech flows into silky-smooth, fast-cold-start web experiences.* 🚀
-
-</div>
 
 <img src="./assets/divider.svg" alt="" width="100%" />
 
@@ -33,7 +26,7 @@ const minhtu = {
   location: "Ho Chi Minh City, Việt Nam 🇻🇳",
   role: "Frontend Developer @ ZaloPay (VNG Corporation)",
   experience: "4+ years (since May 2022)",
-  education: ["BK HCMUT — CSE-K19", "Trần Đại Nghĩa HS — 12CT (1619)"],
+  education: ["BK HCMUT — CSE-K19", "Trần Đại Nghĩa HS — 12CT (16-19)"],
   obsessions: ["Cold-start performance", "60fps motion", "Clean TypeScript", "Design systems"],
   sideQuests: ["Go CLIs + Homebrew tap", "Kotlin Android apps", "Browser extensions"],
   motto: "Knowledge Shared = Knowledge²",
