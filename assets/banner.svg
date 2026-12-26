@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1117"/>
+      <stop offset="55%" stop-color="#101824"/>
+      <stop offset="100%" stop-color="#0D151D"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="900" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14E2C1"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#FF7A59"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="520" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="65%" stop-color="#14E2C1"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#14E2C1" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#14E2C1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF7A59" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#FF7A59" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb3" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="896" height="246" rx="18"/>
+    </clipPath>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+      @keyframes pulseCursor {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes floatA {
+        0%, 100% { transform: translate(0, 0); }
+        50% { transform: translate(18px, -12px); }
+      }
+      @keyframes floatB {
+        0%, 100% { transform: translate(0, 0); }
+        50% { transform: translate(-16px, 14px); }
+      }
+      @keyframes spinSlow {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      .cursor { animation: pulseCursor 1.05s infinite; }
+      .float-a { animation: floatA 7s ease-in-out infinite; }
+      .float-b { animation: floatB 8.5s ease-in-out infinite; }
+      .spin-ring { transform-origin: 760px 128px; animation: spinSlow 24s linear infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .cursor, .float-a, .float-b, .spin-ring { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base -->
+    <rect width="900" height="250" rx="18" fill="url(#bgGrad)"/>
+
+    <!-- Ambient Orbs -->
+    <circle class="float-a" cx="150" cy="40" r="190" fill="url(#orb1)"/>
+    <circle class="float-b" cx="760" cy="195" r="180" fill="url(#orb2)"/>
+    <circle cx="510" cy="30" r="140" fill="url(#orb3)"/>
+
+    <!-- Decorative Window Header Dots -->
+    <circle cx="38" cy="34" r="5.5" fill="#FF5F56"/>
+    <circle cx="58" cy="34" r="5.5" fill="#FFBD2E"/>
+    <circle cx="78" cy="34" r="5.5" fill="#27C93F"/>
+    <text x="102" y="38" fill="#64748B" font-size="12" class="mono">minhtu-le-hoang / portfolio.tsx</text>
+
+    <!-- Hairline header divider -->
+    <line x1="28" y1="54" x2="872" y2="54" stroke="#94A3B8" stroke-opacity="0.14" stroke-width="1"/>
+
+    <!-- Creative Geometric Orbit on Right -->
+    <g class="spin-ring" opacity="0.85">
+      <circle cx="760" cy="128" r="68" stroke="#14E2C1" stroke-opacity="0.28" stroke-width="1.5" stroke-dasharray="8 8"/>
+      <circle cx="828" cy="128" r="5" fill="#14E2C1"/>
+      <circle cx="692" cy="128" r="4" fill="#FF7A59"/>
+    </g>
+    <circle cx="760" cy="128" r="46" fill="#141E2B" stroke="#38BDF8" stroke-opacity="0.32" stroke-width="1.5"/>
+    <text x="760" y="135" text-anchor="middle" fill="#14E2C1" font-size="22" font-weight="700" class="mono">&lt;/&gt;</text>
+
+    <!-- Accent Eyebrow -->
+    <rect x="42" y="82" width="218" height="24" rx="12" fill="#14E2C1" fill-opacity="0.12" stroke="#14E2C1" stroke-opacity="0.35"/>
+    <text x="56" y="98" fill="#14E2C1" font-size="11.5" font-weight="600" class="mono">FRONTEND DEV · 4+ YRS EXP</text>
+
+    <!-- Main Heading -->
+    <text x="42" y="150" fill="url(#titleGrad)" font-size="42" font-weight="800" letter-spacing="-1.2" class="sans">
+      Minh Tú Lê Hoàng
+    </text>
+
+    <!-- Subtitle / Role -->
+    <text x="42" y="182" fill="#CBD5E1" font-size="17" font-weight="500" class="sans">
+      Crafting fast, tactile &amp; zero-jank web UIs at
+      <tspan fill="#38BDF8" font-weight="700">ZaloPay</tspan>
+      <tspan fill="#64748B"> · </tspan>
+      <tspan fill="#FF7A59" font-weight="600">HCMUT CEK19</tspan>
+    </text>
+
+    <!-- Terminal Line -->
+    <text x="42" y="216" fill="#94A3B8" font-size="13.5" class="mono">
+      <tspan fill="#14E2C1">$</tspan> npx minhtu --craft <tspan fill="#F5B942">"smooth motion + fast cold start"</tspan>
+    </text>
+    <rect class="cursor" x="518" y="203" width="8" height="16" rx="1.5" fill="#14E2C1"/>
+  </g>
+
+  <!-- Crisp Gradient Border -->
+  <rect x="1.5" y="1.5" width="897" height="247" rx="18" stroke="url(#borderGrad)" stroke-opacity="0.55" stroke-width="2"/>
+</svg>
