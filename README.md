@@ -2,8 +2,6 @@
   <a href="https://minhtulehoang.github.io/" target="_blank" rel="noopener noreferrer"><img src="./assets/banner.svg" alt="Minh Tú Lê Hoàng — Senior Frontend Developer Banner" width="900" height="260" /></a>
 </p>
 
-<br />
-
 <p align="center">
   <a href="https://minhtulehoang.github.io/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/✨_Portfolio-minhtulehoang.github.io-14E2C1?style=for-the-badge&logoColor=0B1117" alt="Portfolio Website" height="28" /></a>&nbsp;
   <a href="https://minhtulehoang.github.io/blogs/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/📝_Tech_Blog-Read_Notes-38BDF8?style=for-the-badge&logoColor=white" alt="Tech Blog" height="28" /></a>&nbsp;
