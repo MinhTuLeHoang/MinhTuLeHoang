@@ -5,6 +5,8 @@ const LOGIN = process.env.GITHUB_LOGIN || 'MinhTuLeHoang';
 const TOKEN = process.env.GITHUB_TOKEN;
 const CAREER_START = { year: 2022, month: 4 }; // May 2022 (0-indexed month)
 const OUTPUT_PATH = resolve('assets/stats.svg');
+const BANNER_PATH = resolve('assets/banner.svg');
+const README_PATH = resolve('README.md');
 
 if (!TOKEN) {
   console.error('Missing GITHUB_TOKEN environment variable.');
@@ -56,12 +58,16 @@ async function graphql(variables) {
   return json.data.user;
 }
 
-function getExperienceYears(now = new Date()) {
+function getExperienceYearsValue(now = new Date()) {
   let years = now.getUTCFullYear() - CAREER_START.year;
   if (now.getUTCMonth() < CAREER_START.month) {
     years -= 1;
   }
-  return `${Math.max(1, years)}+ yrs`;
+  return Math.max(1, years);
+}
+
+function getExperienceYears(now = new Date()) {
+  return `${getExperienceYearsValue(now)}+ yrs`;
 }
 
 function formatNumber(n) {
@@ -133,6 +139,7 @@ async function main() {
     cursor = user.repositories.pageInfo.endCursor;
   }
 
+  const years = getExperienceYearsValue();
   const stats = {
     experience: getExperienceYears(),
     contributions: totalContributions,
@@ -143,20 +150,49 @@ async function main() {
   console.log('Fetched stats:', stats);
 
   const nextSvg = renderStatsSvg(stats);
-  let prevSvg = '';
+  writeIfChanged(OUTPUT_PATH, nextSvg, 'assets/stats.svg');
+
   try {
-    prevSvg = readFileSync(OUTPUT_PATH, 'utf8');
+    const prevBanner = readFileSync(BANNER_PATH, 'utf8');
+    const nextBanner = prevBanner.replace(
+      /SENIOR FE DEV · \d+\+ YRS EXP/,
+      `SENIOR FE DEV · ${years}+ YRS EXP`
+    );
+    writeIfChanged(BANNER_PATH, nextBanner, 'assets/banner.svg');
+  } catch (err) {
+    console.warn('Could not update assets/banner.svg:', err.message);
+  }
+
+  try {
+    const prevReadme = readFileSync(README_PATH, 'utf8');
+    const nextReadme = prevReadme
+      .replace(
+        /experience: "\d+\+ years \(since May 2022\)"/,
+        `experience: "${years}+ years (since May 2022)"`
+      )
+      .replace(
+        /alt="GitHub Highlights: \d+\+ years experience, [\d,]+ contributions, [\d,]+ repositories, [\d,]+ stars"/,
+        `alt="GitHub Highlights: ${years}+ years experience, ${formatNumber(totalContributions)} contributions, ${formatNumber(totalRepos)} repositories, ${formatNumber(totalStars)} stars"`
+      );
+    writeIfChanged(README_PATH, nextReadme, 'README.md');
+  } catch (err) {
+    console.warn('Could not update README.md:', err.message);
+  }
+}
+
+function writeIfChanged(filePath, nextContent, label) {
+  let prevContent = '';
+  try {
+    prevContent = readFileSync(filePath, 'utf8');
   } catch {
     // file does not exist yet
   }
-
-  if (prevSvg === nextSvg) {
-    console.log('assets/stats.svg is already up to date.');
+  if (prevContent === nextContent) {
+    console.log(`${label} is already up to date.`);
     return;
   }
-
-  writeFileSync(OUTPUT_PATH, nextSvg, 'utf8');
-  console.log(`Updated ${OUTPUT_PATH}`);
+  writeFileSync(filePath, nextContent, 'utf8');
+  console.log(`Updated ${filePath}`);
 }
 
 main().catch((err) => {
