@@ -31,7 +31,7 @@ const minhtu = {
 };
 ```
 
-<img src="./assets/stats.svg" alt="GitHub Highlights: 4+ years experience, 897 contributions, 41 repositories, 31 stars" width="900" height="148" />
+<img src="./assets/stats.svg" alt="GitHub Highlights: 4+ years experience, 1,107 contributions, 28 repositories, 28 stars" width="900" height="148" />
 
 <img src="./assets/divider.svg" alt="" width="900" height="6" />
 
